@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Últimos Movimientos - Wallet</title>
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div class="container mt-5">
+    <h2 class="text-center mb-3">Últimos Movimientos</h2>
+
+    <div class="form-group">
+      <label for="filter">Filtrar por tipo:</label>
+      <select id="filter" class="form-control">
+        <option value="ALL">Todos</option>
+        <option value="DEPOSIT">Depósito</option>
+        <option value="SEND">Transferencia enviada</option>
+        <option value="RECEIVE">Transferencia recibida</option>
+      </select>
+    </div>
+
+    <ul id="txList" class="list-group"></ul>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

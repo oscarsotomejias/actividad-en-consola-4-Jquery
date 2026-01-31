@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Registro - Wallet</title>
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div class="container mt-5">
+    <h2 class="text-center mb-4">Crear Usuario</h2>
+
+    <div id="alert-container"></div>
+
+    <form id="registerForm">
+      <div class="form-group">
+        <label for="name">Nombre:</label>
+        <input type="text" id="name" class="form-control" required />
+      </div>
+
+      <div class="form-group">
+        <label for="regEmail">Email:</label>
+        <input type="email" id="regEmail" class="form-control" required />
+      </div>
+
+      <div class="form-group">
+        <label for="regPassword">Contraseña:</label>
+        <input type="password" id="regPassword" class="form-control" required />
+      </div>
+
+      <div class="form-group">
+        <label for="regPassword2">Confirmar contraseña:</label>
+        <input type="password" id="regPassword2" class="form-control" required />
+      </div>
+
+      <button type="submit" class="btn btn-success btn-block">Registrar</button>
+    </form>
+
+    <p class="text-center mt-3 mb-0">
+      ¿Ya tienes cuenta? <a href="login.html">Volver al login</a>
+    </p>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

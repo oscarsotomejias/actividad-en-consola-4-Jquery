@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Enviar Dinero - Wallet</title>
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div class="container mt-5">
+    <h2 class="text-center mb-3">Enviar Dinero</h2>
+
+    <div id="alert-container"></div>
+
+    <!-- Búsqueda en agenda (consigna) -->
+    <div class="form-group">
+      <label for="search">Buscar en agenda (nombre o email):</label>
+      <input type="text" id="search" class="form-control" placeholder="Ej: maria o maria@mail.com" />
+    </div>
+
+    <!-- Lista agenda -->
+    <h5 class="mb-2">Agenda</h5>
+    <ul id="contactList" class="list-group mb-3"></ul>
+
+    <!-- Mostrar/ocultar formulario para agregar contacto (consigna) -->
+    <button id="toggleAddContact" class="btn btn-outline-secondary btn-block mb-2">
+      Agregar nuevo contacto
+    </button>
+
+    <div id="addContactBox" class="card p-3 mb-3" style="display:none;">
+      <h6 class="mb-2">Agregar contacto (debe existir como usuario registrado)</h6>
+
+      <form id="addContactForm">
+        <div class="form-group">
+          <label for="contactEmail">Email del usuario:</label>
+          <input type="email" id="contactEmail" class="form-control" required />
+        </div>
+
+        <div class="form-group">
+          <label for="contactAlias">Alias (opcional):</label>
+          <input type="text" id="contactAlias" class="form-control" placeholder="Ej: Profe, Amigo, etc." />
+        </div>
+
+        <button type="submit" class="btn btn-secondary btn-block">Guardar contacto</button>
+        <button type="button" id="cancelAddContact" class="btn btn-link btn-block">Cancelar</button>
+      </form>
+    </div>
+
+    <!-- Monto -->
+    <div class="form-group">
+      <label for="sendAmount">Monto a enviar:</label>
+      <input type="number" id="sendAmount" class="form-control" min="1" />
+      <small class="text-muted">Se habilita “Enviar dinero” al seleccionar un contacto.</small>
+    </div>
+
+    <!-- Botón condicional (consigna) -->
+    <button id="sendBtn" class="btn btn-success btn-block" style="display:none;">
+      Enviar dinero
+    </button>
+
+    <!-- Confirmación visual (consigna) -->
+    <p id="send-confirmation" class="text-success font-weight-bold mt-3 mb-0"></p>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
